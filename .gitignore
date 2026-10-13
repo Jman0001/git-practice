@@ -1,0 +1,10 @@
+# Game ROMs and archives: never commit copyrighted game data.
+*.smc
+*.sfc
+*.zip
+
+# Generated from the ROM (contains game code/data).
+aladdin/out/
+
+# Rust build output.
+aladdin/target/

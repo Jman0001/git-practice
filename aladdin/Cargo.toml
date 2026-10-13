@@ -1,0 +1,7 @@
+[package]
+name = "aladdin-dis"
+version = "0.1.0"
+edition = "2021"
+description = "Tracing 65816 disassembler for the SNES Disney's Aladdin ROM (bring your own ROM)"
+
+[dependencies]
